@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m6arefine"
+version = "0.1.0"
+description = "Site-level refinement of nanopore direct RNA m6A calls"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy>=2.0,<3",
+    "pandas>=2.2,<3",
+    "scipy>=1.15,<2",
+    "xgboost>=3.1.2,<4",
+]
+
+[project.scripts]
+m6arefine = "m6arefine.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["m6arefine*"]
+
+[tool.setuptools.package-data]
+m6arefine = ["model/*.json", "model/*.ubj"]
