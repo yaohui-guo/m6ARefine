@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "m6arefine"
-version = "0.1.0"
+version = "1.0.0"
 description = "Site-level refinement of nanopore direct RNA m6A calls"
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
